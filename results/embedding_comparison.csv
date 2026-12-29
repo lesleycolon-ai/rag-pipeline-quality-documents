@@ -1,0 +1,4 @@
+embedding,complete,avg_chunks,missed,seconds_incl_load
+MiniLM,5/6,2.0,Which visual and package checks does the MicroDose Kit pass?,0.6
+BGE-small,5/6,2.0,What is the gamma irradiation range for the MixPath Manifold?,0.6
+E5-small,5/6,2.0,What is the gamma irradiation range for the MixPath Manifold?,2.2

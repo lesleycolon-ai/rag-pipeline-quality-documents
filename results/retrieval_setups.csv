@@ -1,0 +1,5 @@
+setup,complete,avg_chunks,missed
+A: top 5,6/6,5.0,
+B: top 8 + threshold 0.781,6/6,7.3,
+C: B + rerank to top 3,6/6,3.0,
+Hybrid top 8 + rerank to top 3,6/6,3.0,
