@@ -1,4 +1,9 @@
 """Load a PDF, split it into chunks and retrieve with vector search, BM25 and a reranker."""
+import os
+
+# The BM25 library starts JAX if it is installed, and JAX reserves 75% of GPU memory. Keep it on the CPU.
+os.environ["JAX_PLATFORMS"] = "cpu"
+
 import fitz
 from llama_index.core import Document, VectorStoreIndex
 from llama_index.core.node_parser import SentenceSplitter
