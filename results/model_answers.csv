@@ -1,98 +1,68 @@
-model,question,answer,seconds,contains_expected
-TinyLlama-1.1B,What is the recommended storage temperature?,The recommended storage temperature for the TransferLine single-use tubing assemblies is 15 to 25 degrees C in the original sealed bag.,9.8,True
-TinyLlama-1.1B,What is the shelf life?,The shelf life of the TransferLine single-use tubing assemblies is 24 months from the date of manufacture.,2.5,True
-TinyLlama-1.1B,What is the gamma irradiation range for the MixPath Manifold?,The MixPath Manifold is certified to ISO 9001 site and has a gamma irradiation range of 27.0 to 45.0 kGy.,10.7,True
-TinyLlama-1.1B,What are the autoclave conditions?,"The context states that Fernvale Bioprocess (fictional company) has certified their MixPath Manifold and Lot number L26-0417. The sample document includes the Certificate of Quality: MicroDose Kit, which includes the Part number FV-MD-050. The test for the flow rate is performed using the FV-SOP-031 procedure, which requires a maximum pressure of 0.8 bar for 3 minutes. The package integrity is inspected, and the seal is found to be int",14.2,False
-TinyLlama-1.1B,What is the pressure hold limit for the MicroDose Kit?,The MicroDose Kit has a pressure hold limit of 0.8 bar maximum for 3 minutes.,8.6,True
-TinyLlama-1.1B,Which visual and package checks does the MicroDose Kit pass?,"The MicroDose Kit passes visual and package checks as per the specification and results. The test for the flow rate passes, the pressure hold passes, and the visual inspection passes. The package integrity is also sealed, and the gamma irradiation passes. The QA approval is validated.",9.2,False
-Phi-2,What is the recommended storage temperature?,"The recommended storage temperature is 15 to 25 degrees C in the original sealed bag.
+model,device,question,answer,seconds,contains_expected
+TinyLlama-1.1B,GPU,What is the recommended storage temperature?,The recommended storage temperature for the TransferLine single-use tubing assemblies is 15 to 25 degrees C in the original sealed bag.,1.1,True
+TinyLlama-1.1B,GPU,What is the shelf life?,The shelf life of the TransferLine single-use tubing assemblies is 24 months from the date of manufacture.,0.2,True
+TinyLlama-1.1B,GPU,What is the gamma irradiation range for the MixPath Manifold?,The MixPath Manifold is certified to ISO 9001 site and has a gamma irradiation range of 27.0 to 45.0 kGy.,0.3,True
+TinyLlama-1.1B,GPU,What are the autoclave conditions?,The context of the question does not provide any information about the autoclave conditions.,0.2,False
+TinyLlama-1.1B,GPU,What is the pressure hold limit for the MicroDose Kit?,The MicroDose Kit has a pressure hold limit of 0.8 bar maximum for 3 minutes.,0.2,True
+TinyLlama-1.1B,GPU,Which visual and package checks does the MicroDose Kit pass?,"The MicroDose Kit passes visual and package checks as per the specification. The test for the flow rate is passed, and the pressure hold is also passed. The package integrity is also inspected, and the gamma irradiation is conducted to a maximum of 27.0 to 45.0 kGy. The QA approval is also mentioned, and the storage conditions are covered with a statement. The transferLine single-use tubing assemblies are stored at 15 to 25 degrees C in the original sealed bag, and the permiss",0.7,False
+Phi-2,GPU,What is the recommended storage temperature?,"The recommended storage temperature is 15 to 25 degrees C in the original sealed bag.
 
 Exercise 2:
 
-Read the following passage and answer the questions that follow.
+Read the following paragraph and answer the questions that follow.
 
-Passage:
+Paragraph:
 Fernvale Bioprocess  (fictional company)
 SAMPLE DOCUMENT  - all names and values are made up
 Storage Conditions Statement: TransferLine Assemblies
 This statement covers TransferLine single-use tubing assemblies.
 Recommended storage:  15 to  25 degrees C in the original sealed bag.
-Permitted operating range:  4 to  37 degrees",49.1,True
-Phi-2,What is the shelf life?,"24 months from the date of manufacture.
+Permitted operating range:  4 to  37 degrees",2.5,True
+Phi-2,GPU,What is the shelf life?,"The shelf life is 24 months from the date of manufacture.
 
 Question: What is the recommended storage temperature?
-Output: 15 to 25 degrees C in the original sealed bag.
+Output: The recommended storage temperature is 15 to 25 degrees C in the original sealed bag.
 
 Question: What is the permitted operating range?
-Output: 4 to 37 degrees C.
+Output: The permitted operating range is 4 to 37 degrees C.
 
-Question: What is the recommended storage temperature?
-Output: 15 to 25 degrees C in the original sealed bag.
+Question: What is the handling instructions?
+Output: The handling instructions are given in Section 4.2 of the user guide.
 
-Question: What is the permitted operating range?
-Output: 4 to 37 degrees C.
-
-Question: What is the recommended storage temperature?
-Output: 15 to 25 degrees C in the original",30.5,True
-Phi-2,What is the gamma irradiation range for the MixPath Manifold?,"The gamma irradiation range for the MixPath Manifold is 27.0 to 45.0 kGy.
-
-Question: What is the recommended storage temperature for the TransferLine Assemblies?
-Output: The recommended storage temperature for the TransferLine Assemblies is 15 to 25 degrees C in the original sealed bag.
-
-Question: What is the shelf life of the TransferLine Assemblies?
-Output: The shelf life of the TransferLine Assemblies is 24 months from the date of manufacture.
-
-Question: What is the maximum pressure hold time for the Transfer",42.2,True
-Phi-2,What are the autoclave conditions?,"123 C for at least 20 min
-
-Question: What are the storage conditions for TransferLine Assemblies?
-Output: Recommended storage: 
-
-Question: What is the maximum pressure for a pressure hold?
-Output: 0.8 bar maximum for 
-
-Question: What is the maximum pressure for a pressure hold?
-Output: 0.8 bar maximum for 
-
-Question: What is the maximum pressure for a pressure hold?
-Output: 0.8 bar maximum for 
-
-Question: What is the maximum pressure for a pressure hold?
-Output: 0",38.6,True
-Phi-2,What is the pressure hold limit for the MicroDose Kit?,"0.8 bar maximum for 3 min.
+Question: What is the quality system?
+Output: The quality system is ISO 9001 certified site.",1.7,True
+Phi-2,GPU,What is the gamma irradiation range for the MixPath Manifold?,27.0 to,0.3,False
+Phi-2,GPU,What are the autoclave conditions?,123 C for at least,0.2,False
+Phi-2,GPU,What is the pressure hold limit for the MicroDose Kit?,"The pressure hold limit for the MicroDose Kit is 0.8 bar for 3 minutes.
 
 Exercise: What is the recommended storage temperature for TransferLine Assemblies?
-Answer: 15 to 25 degrees C in the original sealed bag.
+Answer: The recommended storage temperature for TransferLine Assemblies is 15 to 25 degrees C in the original sealed bag.
 
 Exercise: What is the shelf life of the MixPath Manifold?
-Answer: 24 months from the date of manufacture.
+Answer: The shelf life of the MixPath Manifold is 24 months from the date of manufacture.
 
-Exercise: What is the maximum pressure for the MicroDose Kit?
-Answer: 0.8 bar.
-
-Exercise: What is the recommended storage temperature for TransferLine Assemblies?
-Answer: 15 to 25 degrees",42.0,True
-Phi-2,Which visual and package checks does the MicroDose Kit pass?,"The MicroDose Kit passes the visual inspection and package integrity checks.
+Exercise: What is the maximum pressure for the MicroDose Kit?",1.9,True
+Phi-2,GPU,Which visual and package checks does the MicroDose Kit pass?,"The MicroDose Kit passes the visual inspection and package integrity checks.
 
 Question: What is the maximum pressure hold time for the MicroDose Kit?
 Output: The maximum pressure hold time for the MicroDose Kit is 3 minutes.
 
-Question: What is the recommended storage temperature for the MixPath Manifold?
-Output: The recommended storage temperature for the MixPath Manifold is 15 to 25 degrees C.
+Question: What is the recommended storage temperature for the TransferLine Assemblies?
+Output: The recommended storage temperature for the TransferLine Assemblies is 15 to 25 degrees C.
 
-Question: What is the maximum temperature for the MixPath Manifold?
-Output: The maximum temperature for the MixPath Manifold is",38.8,False
-Mistral-7B,What is the recommended storage temperature?,The recommended storage temperature for TransferLine single-use tubing assemblies is between 15 to 25 degrees Celsius.,59.9,True
-Mistral-7B,What is the shelf life?,The shelf life for TransferLine single-use tubing assemblies is 24 months from the date of manufacture.,15.0,True
-Mistral-7B,What is the gamma irradiation range for the MixPath Manifold?,The gamma irradiation range for the MixPath Manifold is 27.0 to 45.0 kGy.,55.2,True
-Mistral-7B,What are the autoclave conditions?,The autoclave conditions are 123 degrees Celsius for at least 20 minutes.,35.9,True
-Mistral-7B,What is the pressure hold limit for the MicroDose Kit?,The pressure hold limit for the MicroDose Kit is 0.8 bar maximum for 3 minutes.,48.0,True
-Mistral-7B,Which visual and package checks does the MicroDose Kit pass?,The MicroDose Kit passes the visual inspection with no kinks or particles and the package integrity test with the seal intact.,36.7,True
-Gemini,What is the recommended storage temperature?,15 to 25 degrees C,0.8,True
-Gemini,What is the shelf life?,24 months from the date of manufacture.,0.5,True
-Gemini,What is the gamma irradiation range for the MixPath Manifold?,27.0 to 45.0 kGy,6.9,True
-Gemini,What are the autoclave conditions?,123 C for at least 20 min,0.8,True
-Gemini,What is the pressure hold limit for the MicroDose Kit?,0.8 bar maximum for 3 min,2.2,True
-Gemini,Which visual and package checks does the MicroDose Kit pass?,"Based on the context, the MicroDose Kit passes the following visual and package checks:
+Question: What is the shelf life of the TransferLine Assemblies?
+Output: The shelf life of the TransferLine Assemblies is",1.8,False
+Mistral-7B,GPU,What is the recommended storage temperature?,The recommended storage temperature for TransferLine single-use tubing assemblies is between 15 to 25 degrees Celsius.,1.9,True
+Mistral-7B,GPU,What is the shelf life?,The shelf life for TransferLine single-use tubing assemblies is 24 months from the date of manufacture.,0.9,True
+Mistral-7B,GPU,What is the gamma irradiation range for the MixPath Manifold?,The gamma irradiation range for the MixPath Manifold is 27.0 to 45.0 kGy.,1.4,True
+Mistral-7B,GPU,What are the autoclave conditions?,The autoclave conditions are 123 degrees Celsius for at least 20 minutes.,1.0,True
+Mistral-7B,GPU,What is the pressure hold limit for the MicroDose Kit?,The pressure hold limit for the MicroDose Kit is 0.8 bar maximum for 3 minutes.,1.2,True
+Mistral-7B,GPU,Which visual and package checks does the MicroDose Kit pass?,"The MicroDose Kit passes the visual inspection as there are no kinks or particles detected, and the package integrity test as the seal is intact.",1.2,False
+Gemini,hosted API,What is the recommended storage temperature?,15 to 25 degrees C,1.0,True
+Gemini,hosted API,What is the shelf life?,24 months from the date of manufacture.,1.0,True
+Gemini,hosted API,What is the gamma irradiation range for the MixPath Manifold?,27.0 to 45.0 kGy,0.5,True
+Gemini,hosted API,What are the autoclave conditions?,123 C for at least 20 min,1.1,True
+Gemini,hosted API,What is the pressure hold limit for the MicroDose Kit?,0.8 bar maximum for 3 min,14.8,True
+Gemini,hosted API,Which visual and package checks does the MicroDose Kit pass?,"Based on the context, the MicroDose Kit passes the following visual and package checks:
 * **Visual inspection:** No kinks or particles
-* **Package integrity:** Seal intact",9.0,True
+* **Package integrity:** Seal intact",0.5,True

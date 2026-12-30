@@ -1,5 +1,5 @@
 model,contains_expected,avg_seconds
-TinyLlama-1.1B,4,9.2
-Phi-2,5,40.2
-Mistral-7B,6,41.8
-Gemini,6,3.4
+TinyLlama-1.1B,4,0.5
+Phi-2,3,1.4
+Mistral-7B,5,1.3
+Gemini,6,3.2
