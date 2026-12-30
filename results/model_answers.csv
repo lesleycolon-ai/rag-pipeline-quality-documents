@@ -88,3 +88,11 @@ Mistral-7B,What is the gamma irradiation range for the MixPath Manifold?,The gam
 Mistral-7B,What are the autoclave conditions?,The autoclave conditions are 123 degrees Celsius for at least 20 minutes.,35.9,True
 Mistral-7B,What is the pressure hold limit for the MicroDose Kit?,The pressure hold limit for the MicroDose Kit is 0.8 bar maximum for 3 minutes.,48.0,True
 Mistral-7B,Which visual and package checks does the MicroDose Kit pass?,The MicroDose Kit passes the visual inspection with no kinks or particles and the package integrity test with the seal intact.,36.7,True
+Gemini,What is the recommended storage temperature?,15 to 25 degrees C,0.8,True
+Gemini,What is the shelf life?,24 months from the date of manufacture.,0.5,True
+Gemini,What is the gamma irradiation range for the MixPath Manifold?,27.0 to 45.0 kGy,6.9,True
+Gemini,What are the autoclave conditions?,123 C for at least 20 min,0.8,True
+Gemini,What is the pressure hold limit for the MicroDose Kit?,0.8 bar maximum for 3 min,2.2,True
+Gemini,Which visual and package checks does the MicroDose Kit pass?,"Based on the context, the MicroDose Kit passes the following visual and package checks:
+* **Visual inspection:** No kinks or particles
+* **Package integrity:** Seal intact",9.0,True

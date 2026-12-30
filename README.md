@@ -34,17 +34,20 @@ All results below come from a **made-up sample document** (a fictional company w
 | C: B + rerank to top 3 | 6/6 | 3.0 |
 | Hybrid top 8 + rerank to top 3 | 6/6 | 3.0 |
 
-## Answer models (256-token chunks, BGE-small, top 3, CPU only)
+## Answer models (256-token chunks, BGE-small, top 3)
 
 | Model | Complete (of 6) | Avg. seconds |
 |---|---|---|
 | TinyLlama-1.1B | 4 | 9.2 |
 | Phi-2 | 5 | 40.2 |
 | Mistral-7B | 6 | 41.8 |
+| Gemini (gemini-3.5-flash-lite) | 6 | 3.4 |
 
 Reading the [full answers](results/model_answers.csv): Mistral-7B answered directly. Phi-2 often started right, then kept writing made-up follow-up questions and answers, some of them wrong. TinyLlama drifted off topic on the autoclave question and listed unrelated tests for the visual and package question.
 
-Gemini isn't in this table. `compare_models.py` includes it when `GEMINI_API_KEY` is set.
+The three open-source models ran together on a CPU-only machine. Gemini is a hosted API and was run from Google Colab, so don't compare its time directly with the others. In a separate Colab GPU run, Phi-2 scored 3 of 6 instead of 5, with two answers cut short, so results can change with the environment.
+
+`compare_models.py` includes Gemini when `GEMINI_API_KEY` is set.
 
 ## Original runs
 
